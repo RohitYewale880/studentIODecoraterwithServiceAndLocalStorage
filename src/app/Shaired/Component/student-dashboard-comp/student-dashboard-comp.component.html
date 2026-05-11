@@ -1,0 +1,19 @@
+<div class="container pt-5">
+    <div class="row">
+        <div class="col-md-4">
+            <app-student-form-comp
+            [editstudentobj]="geteditObj"
+            (emitAddstd)="GetNewobj($event)"
+            (emitupdatestd)="GetupdatedObj($event)"
+            ></app-student-form-comp>
+        </div>
+        <div class="col-md-8">
+            <app-student-table-comp 
+            (_editemiter)="getEditobj($event)"
+            (_removeConfirm)="getConfirmation($event)"
+            (emitcheckedObj)="getcheckedObj($event)"
+            [stdArray]="SArray"
+            ></app-student-table-comp>
+        </div>
+    </div>
+</div>
