@@ -50,6 +50,12 @@ export class StudentDashboardCompComponent implements OnInit {
   }
 
   GetupdatedObj(obj:IStd){
+
+
+
+
+
+    
     let getindex = this.SArray.findIndex((ele) => ele.id === obj.id)
     this.SArray[getindex] = obj
     localStorage.setItem('stdArray', JSON.stringify(this.SArray))

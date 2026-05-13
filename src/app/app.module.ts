@@ -8,6 +8,9 @@ import { StudentFormCompComponent } from './Shaired/Component/student-form-comp/
 import { StudentTableCompComponent } from './Shaired/Component/student-table-comp/student-table-comp.component';
 import { MatetialModuleModule } from './Shaired/Module/matetial-module/matetial-module.module';
 import { MatdilogboxComponent } from './Shaired/Component/matdilogbox/matdilogbox.component';
+import { CricketerDashboardCompComponent } from './Shaired/Component/cricketer-dashboard-comp/cricketer-dashboard-comp.component';
+import { CricketerFormCompComponent } from './Shaired/Component/cricketer-form-comp/cricketer-form-comp.component';
+import { CricketerInfoCompComponent } from './Shaired/Component/cricketer-info-comp/cricketer-info-comp.component';
 
 @NgModule({
   declarations: [
@@ -15,7 +18,10 @@ import { MatdilogboxComponent } from './Shaired/Component/matdilogbox/matdilogbo
     StudentDashboardCompComponent,
     StudentFormCompComponent,
     StudentTableCompComponent,
-    MatdilogboxComponent
+    MatdilogboxComponent,
+    CricketerDashboardCompComponent,
+    CricketerFormCompComponent,
+    CricketerInfoCompComponent
   ],
   imports: [
     BrowserModule,

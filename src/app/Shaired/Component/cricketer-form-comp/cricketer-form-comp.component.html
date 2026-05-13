@@ -1,0 +1,55 @@
+<div class="col-md-12">
+    <mat-card>
+        <mat-card-content>
+            <h1 style="font-weight: 600;">{{isineditmode ? 'Update Player' : 'Add Player'}}</h1>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="fullName"><strong>Full Name</strong></label>
+                        <input #fullName type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="age"><strong>Age</strong></label>
+                        <input #age type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="country"><strong>Country</strong></label>
+                        <input #country type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="role"><strong>Role</strong></label>
+                        <input #role type="text" class="form-control">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="team"><strong>Team</strong></label>
+                        <input #team type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="matches"><strong>Matches</strong></label>
+                        <input #matches type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="runs"><strong>Runs</strong></label>
+                        <input #runs type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="image"><strong>Image Url</strong></label>
+                        <input #image type="text" class="form-control">
+                    </div>
+                </div>
+                <button
+                (click)="onAddstd()"
+                *ngIf="!isineditmode"
+                class="w-100 mt-2" mat-raised-button color="primary">Add Player</button>
+                <button
+                (click)="onUpdatestd()"
+                *ngIf="isineditmode"
+                class="w-100 mt-2" mat-raised-button color="primary">Update Player</button>
+            </div>
+
+        </mat-card-content>
+    </mat-card>
+</div>
